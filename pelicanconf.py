@@ -1,6 +1,6 @@
 AUTHOR = 'Anya'
 SITENAME = 'My blog'
-SITEURL = ""
+SITEURL = "https://anyyyyyaaaaa.github.io/my-blog"
 PLUGINS = ['yaml_metadata']
 PATH = "content"
 IGNORE_FILES = ['*.pyc', '.DS_Store']
