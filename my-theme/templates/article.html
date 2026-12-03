@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block content %}
+<article class="single-article">
+    <h1>{{ article.title }}</h1>
+    <p class="meta">Опубликовано: {{ article.date.strftime('%d.%m.%Y') }}</p>
+    <div class="content">
+        {{ article.content }}
+    </div>
+</article>
+{% endblock %}

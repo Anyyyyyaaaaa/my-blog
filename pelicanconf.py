@@ -7,7 +7,7 @@ IGNORE_FILES = ['*.pyc', '.DS_Store']
 TIMEZONE = 'Europe/Moscow'
 STATIC_PATHS = ['images']
 DEFAULT_LANG = 'ru'
-THEME = 'D:/obsid/themes/my'
+THEME = 'my-theme'
 # Feed generation is usually not desired when developing
 FEED_ALL_ATOM = None
 CATEGORY_FEED_ATOM = None

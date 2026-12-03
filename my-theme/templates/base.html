@@ -1,0 +1,27 @@
+{% extends "!simple/base.html" %}
+
+{% block head %}
+{{ super() }}
+<link rel="stylesheet" type="text/css" href="{{ SITEURL }}/theme/css/style.css" />
+{% endblock %}
+
+{% block header %}
+<header style="background: #333; color: #fff; padding: 20px; text-align: center;">
+    <h1><a href="{{ SITEURL }}/" style="color: #fff; text-decoration: none;">{{ SITENAME }}</a></h1>
+    <nav>
+        <a href="{{ SITEURL }}/" style="color: #ccc; margin: 0 10px;">Главная</a>
+        <!-- Можно добавить ссылки на архивы или страницы, если нужно -->
+    </nav>
+</header>
+{% endblock %}
+
+{% block content %}
+<!-- Сюда будут вставляться index.html и article.html -->
+{% endblock %}
+
+{% block footer %}
+<footer style="background: #222; color: #aaa; padding: 15px; text-align: center; margin-top: 40px;">
+    <p>&copy; 2026 Мой личный блог. Сделано вручную на Pelican.</p>
+    <p>Все права защищены.</p>
+</footer>
+{% endblock %}

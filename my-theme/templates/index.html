@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container">
+    <h2>Последние статьи</h2>
+    <ul class="article-list">
+    {% for article in articles_page.object_list[:5] %}
+        <li>
+            <h3><a href="{{ SITEURL }}/{{ article.url }}">{{ article.title }}</a></h3>
+            <p class="meta">{{ article.date.strftime('%d.%m.%Y') }} | Категория: {{ article.category }}</p>
+            <p>{{ article.summary }}</p>
+        </li>
+    {% endfor %}
+    </ul>
+</div>
+{% endblock %}
