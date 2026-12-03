@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 
+<<<<<<< Updated upstream
 {% block content %}
 <article class="single-article">
     <h1>{{ article.title }}</h1>
@@ -9,3 +10,16 @@
     </div>
 </article>
 {% endblock %}
+=======
+{% block title %}{{ article.title }} — {{ SITENAME }}{% endblock %}
+
+{% block content %}
+    <article>
+        <h1>{{ article.title }}</h1>
+        <time datetime="{{ article.date.strftime('%Y-%m-%d') }}">{{ article.date.strftime('%d.%m.%Y') }}</time>
+        <div class="post-text">
+            {{ article.content }}
+        </div>
+    </article>
+{% endblock %}
+>>>>>>> Stashed changes

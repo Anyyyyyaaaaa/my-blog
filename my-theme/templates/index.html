@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 
 {% block content %}
+<<<<<<< Updated upstream
 <div class="container">
     <h2>Последние статьи</h2>
     <ul class="article-list">
@@ -14,3 +15,18 @@
     </ul>
 </div>
 {% endblock %}
+=======
+    {% block content_title %}<h1>Последние статьи</h1>{% endblock %}
+    {% if page_name == 'index' %}
+        {% set articles = articles[:5] %}
+    {% endif %}
+    <ul class="post-list">
+        {% for article in articles %}
+            <li>
+                <a href="{{ SITEURL }}/{{ article.url }}">{{ article.title }}</a>
+                <time datetime="{{ article.date.strftime('%Y-%m-%d') }}">{{ article.date.strftime('%d.%m.%Y') }}</time>
+            </li>
+        {% endfor %}
+    </ul>
+{% endblock %}
+>>>>>>> Stashed changes

@@ -1,7 +1,13 @@
+from pelican.settings import DEFAULT_CONFIG
+
 AUTHOR = 'Anya'
 SITENAME = 'My blog'
 SITEURL = "https://anyyyyyaaaaa.github.io/my-blog"
 PLUGINS = ['yaml_metadata']
+MARKDOWN = {
+    **DEFAULT_CONFIG['MARKDOWN'],
+    'extensions': ['l2m4m:LaTeX2MathMLExtension'],
+}
 PATH = "content"
 IGNORE_FILES = ['*.pyc', '.DS_Store']
 TIMEZONE = 'Europe/Moscow'
@@ -29,7 +35,6 @@ SOCIAL = [
     ("Another social link", "#"),
 ]
 
-DEFAULT_PAGINATION = 10
+DEFAULT_PAGINATION = False
 
-# Uncomment following line if you want document-relative URLs when developing
-# RELATIVE_URLS = True
+RELATIVE_URLS = True

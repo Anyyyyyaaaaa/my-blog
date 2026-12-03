@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 {% extends "!simple/base.html" %}
 
 {% block head %}
@@ -25,3 +26,31 @@
     <p>Все права защищены.</p>
 </footer>
 {% endblock %}
+=======
+<!DOCTYPE html>
+<html lang="{{ DEFAULT_LANG }}">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}{{ SITENAME }}{% endblock %}</title>
+    <link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="site-name" href="{{ SITEURL }}/index.html">{{ SITENAME }}</a>
+        <nav aria-label="Основная навигация">
+            <a href="{{ SITEURL }}/index.html">Главная</a>
+            <a href="{{ SITEURL }}/archives.html">Архив</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        Учебный блог · {{ AUTHOR }}
+    </footer>
+</body>
+</html>
+>>>>>>> Stashed changes
